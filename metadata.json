@@ -1,0 +1,5 @@
+{
+  "name": "Bhagya Groups Billing System",
+  "description": "A comprehensive billing and inventory management system for Bhagya Groups, featuring real-time product management, dynamic billing, user tracking, and financial record-keeping, all powered by Firebase Firestore.",
+  "requestFramePermissions": []
+}
